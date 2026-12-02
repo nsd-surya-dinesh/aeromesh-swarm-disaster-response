@@ -1,0 +1,39 @@
+{
+  "battery_reserve": 0.2,
+  "capabilities": {
+    "example_scenario_inputs": true,
+    "four_virtual_uavs": true,
+    "gcs_ack": true,
+    "ground_to_uav": true,
+    "multi_hop_delivery": true,
+    "roi_detection": true,
+    "saved_logs": true,
+    "uav_relay_mesh": true
+  },
+  "document_classification": "PARTICIPANT_DELIVERABLE_NOT_ORGANIZER_APPROVAL",
+  "duration_s": 1080,
+  "endpoints": [
+    "127.0.0.1:14650",
+    "127.0.0.1:14660",
+    "127.0.0.1:14670",
+    "127.0.0.1:14680"
+  ],
+  "expiry_utc": "2026-11-30T06:30:00Z",
+  "local_only": true,
+  "max_altitude_m": 100.0,
+  "max_hop_m": 100.0,
+  "max_speed_ms": 5.0,
+  "min_separation_m": 20.0,
+  "operator": "PARTICIPANT_SS_OPERATOR",
+  "physical_disabled": true,
+  "plan_class": "PART2_PARTICIPANT_DELIVERABLE",
+  "production_gates_untouched": true,
+  "retention_root": "final_evidence/participant_part2/runs/PART2_LOCAL_SIM_001",
+  "run_id": "PART2_LOCAL_SIM_015",
+  "scenario": "./uavsim/scenarios/forest_rescue.yaml",
+  "scope": "LOCAL_DEV_SITL_ONLY",
+  "seed": 17,
+  "sortie_cap_s": 1080.0,
+  "timestamp_utc": "2026-11-28T12:40:00Z",
+  "uav_count": 4
+}
