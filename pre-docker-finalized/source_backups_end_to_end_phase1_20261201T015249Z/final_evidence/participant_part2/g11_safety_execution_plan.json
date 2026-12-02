@@ -1,0 +1,13 @@
+{
+  "plan_class": "PART2_PARTICIPANT_DELIVERABLE",
+  "document_classification": "PARTICIPANT_DELIVERABLE_NOT_ORGANIZER_APPROVAL",
+  "separation_m": 20.0,
+  "tree_clearance_m": 5.0,
+  "vertical_layer_m": 5.0,
+  "telemetry_age_s": 5.0,
+  "link_loss_timeout_s": 10.0,
+  "landing_distance_m": 2.0,
+  "abort_owner": "PARTICIPANT_SAFETY_LEAD",
+  "estop_owner": "PARTICIPANT_SAFETY_LEAD",
+  "owner_note": "Role labels supplied by the participant; not signatures and not organizer approval"
+}
